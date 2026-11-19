@@ -11,6 +11,8 @@ Infrastructure control plane built with **Rust (Axum)** and **React**.
 
 **Repository:** https://github.com/BTF-Kabir-2020/NebulaGrid
 
+**Project page:** https://ghourchiani.ir/projects/nebulagrid
+
 ```bash
 docker compose -f labs/docker-compose.lab.yml --profile full up -d --build
 # UI  http://localhost:5173   admin / admin123
